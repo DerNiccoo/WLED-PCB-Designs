@@ -5,7 +5,8 @@ A 4-channel WLED controller board built around the custom [ESP32-S3 dev board](.
 ## Overview
 
 <img width="2364" height="1290" alt="image" src="https://github.com/user-attachments/assets/489bfd48-8d9e-4e52-b717-9b9e58d0c3d9" />
-<img width="2364" height="1290" alt="image" src="https://github.com/user-attachments/assets/d13bb4f6-be94-4120-8c79-d8eed5db6016" />
+<img width="1399" height="620" alt="grafik" src="https://github.com/user-attachments/assets/0d89e32c-acf6-42c7-b621-ab96fef196ad" />
+
 
 
 This board was designed to be a clean, self-contained controller unit. It plugs the ESP32-S3 board into a socket, handles all power routing, level shifting, MOSFET switching, and fusing in one place. Two power inputs are available, but only **one should be active at a time** — a Schottky diode (D2) and TVS diode (D1) protect the board when switching sources.
@@ -25,7 +26,7 @@ This board was designed to be a clean, self-contained controller unit. It plugs 
 
 The controller board uses the following signals from the ESP32-S3 board headers:
 
-<img width="743" height="761" alt="image" src="https://github.com/user-attachments/assets/4e357297-155b-4618-b4ad-3499a751109e" />
+<img width="742" height="697" alt="grafik" src="https://github.com/user-attachments/assets/e9c2fef4-b208-471a-a135-b53076d7fbd9" />
 
 ### Digital LED Strip Signals
 
@@ -50,14 +51,17 @@ The controller board uses the following signals from the ESP32-S3 board headers:
 
 ## Schematic
 
-<img width="1965" height="520" alt="image" src="https://github.com/user-attachments/assets/5f4303a7-7de2-47a5-9027-dec80ba56052" />
-<img width="2075" height="771" alt="image" src="https://github.com/user-attachments/assets/b80a80f1-d02d-47b1-88f1-23a45b13e978" />
-<img width="1657" height="784" alt="image" src="https://github.com/user-attachments/assets/d4323f73-7ec9-4dd2-ae20-5e588d5fc268" />
+<img width="1593" height="1094" alt="grafik" src="https://github.com/user-attachments/assets/c79ff00e-e662-4e29-9ed8-ef3f6e278e16" />
+
 
 
 ## PCB Layout
 
-<img width="1908" height="874" alt="image" src="https://github.com/user-attachments/assets/dedf7c96-bdb5-4393-a50c-0bac8fd8f99f" />
+<img width="1878" height="721" alt="grafik" src="https://github.com/user-attachments/assets/77f827ca-9a7f-4e71-b6e2-90710d278141" />
+<img width="1750" height="882" alt="grafik" src="https://github.com/user-attachments/assets/d5b6f5a0-8f16-48c9-9e40-25dfadafccc6" />
+<img width="1279" height="1168" alt="grafik" src="https://github.com/user-attachments/assets/2a9d6a46-8b4a-4258-9454-17eb392adfb6" />
+<img width="1350" height="756" alt="grafik" src="https://github.com/user-attachments/assets/a7dfcc43-851f-4a21-b231-353455222175" />
+
 
 ***
 
